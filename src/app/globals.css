@@ -1,26 +1,99 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-obsidian: #080808;
+  --color-charcoal: #141414;
+  --color-charcoal-elevated: #1b1b1b;
+  --color-gold: #c5a36a;
+  --color-gold-light: #d8bc8a;
+  --color-ivory: #f5f2ec;
+  --color-mist: #a19e95;
+  --color-ash: #6e6b63;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #080808;
+    color: #f5f2ec;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #080808;
+    color: #f5f2ec;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(197, 163, 106, 0.28);
+    color: #f5f2ec;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroBackdropSettle {
+  0% {
+    opacity: 0.35;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes hairlineReveal {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.animate-hero-backdrop {
+  animation: heroBackdropSettle 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-fade {
+  opacity: 0;
+  animation: heroFadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-line {
+  opacity: 0;
+  transform-origin: center;
+  animation: hairlineReveal 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-hero-backdrop,
+  .animate-hero-fade,
+  .animate-hero-line {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
