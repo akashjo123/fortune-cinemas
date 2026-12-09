@@ -6,7 +6,7 @@ export function HeroSection() {
     <section
       id="home"
       aria-label="Fortune Cinemas Hero"
-      className="relative flex w-full flex-col items-center justify-center overflow-hidden bg-[#080808] pt-20 pb-24 md:min-h-[100svh]"
+      className="relative flex w-full flex-col items-center justify-center overflow-hidden bg-[#080808] pt-20 pb-20 md:min-h-[100svh] md:pb-24"
     >
       <h1 className="sr-only">
         Fortune Cinemas — Bringing Stories to Life. Where Stories Become Cinema.
@@ -28,7 +28,7 @@ export function HeroSection() {
       {/* Explore Our Movies CTA */}
       <div
         style={{ animationDelay: "320ms" }}
-        className="animate-hero-fade relative z-10 mt-8 px-6 text-center sm:mt-10"
+        className="animate-hero-fade relative z-10 mt-6 px-6 text-center sm:mt-10"
       >
         <Link
           href="/movies"
@@ -56,12 +56,12 @@ export function HeroSection() {
         href="#about"
         aria-label="Scroll to About Fortune Cinemas"
         style={{ animationDelay: "600ms" }}
-        className="animate-hero-fade absolute bottom-6 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2.5 text-[10px] uppercase tracking-[0.3em] text-[#A19E95] transition-colors hover:text-[#C5A36A] sm:bottom-8 sm:gap-3"
+        className="animate-hero-fade absolute bottom-3 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-[10px] uppercase tracking-[0.3em] text-[#A19E95] transition-colors hover:text-[#C5A36A] sm:bottom-8 sm:gap-3"
       >
         <span>Scroll</span>
         <span
           aria-hidden="true"
-          className="h-7 w-px bg-gradient-to-b from-[#C5A36A]/80 to-transparent sm:h-8"
+          className="h-5 w-px bg-gradient-to-b from-[#C5A36A]/80 to-transparent sm:h-8"
         />
       </a>
     </section>
