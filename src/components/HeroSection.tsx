@@ -15,7 +15,7 @@ export function HeroSection() {
       {/* Full-width 16:9 studio banner preserving original artwork and quality */}
       <div className="animate-hero-backdrop relative z-10 w-full">
         <Image
-          src="/images/hero-cinema.jpg"
+          src="/images/cinema.pngpg"
           alt="Fortune Cinemas — Bringing Stories to Life. Where Stories Become Cinema."
           width={1024}
           height={576}
