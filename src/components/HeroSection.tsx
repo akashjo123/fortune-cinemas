@@ -6,25 +6,23 @@ export function HeroSection() {
     <section
       id="home"
       aria-label="Fortune Cinemas Hero"
-      className="relative flex min-h-[100svh] w-full flex-col items-center justify-center overflow-hidden bg-[#080808] pt-20 pb-24 sm:pt-24 md:pb-24"
+      className="relative flex w-full flex-col items-center justify-center overflow-hidden bg-[#080808] pt-20 pb-24 md:min-h-[100svh]"
     >
       <h1 className="sr-only">
         Fortune Cinemas — Bringing Stories to Life. Where Stories Become Cinema.
       </h1>
 
-      {/* Uncropped 16:9 studio banner preserving original artwork and quality across mobile & desktop */}
-      <div className="animate-hero-backdrop relative z-10 w-full md:px-10">
-        <div className="mx-auto aspect-video w-full max-w-[1152px] md:max-w-[min(1152px,117svh)]">
-          <Image
-            src="/images/hero-cinema.jpg"
-            alt="Fortune Cinemas — Bringing Stories to Life. Where Stories Become Cinema."
-            width={1024}
-            height={576}
-            preload
-            unoptimized
-            className="block h-full w-full object-contain"
-          />
-        </div>
+      {/* Full-width 16:9 studio banner preserving original artwork and quality */}
+      <div className="animate-hero-backdrop relative z-10 w-full">
+        <Image
+          src="/images/hero-cinema.jpg"
+          alt="Fortune Cinemas — Bringing Stories to Life. Where Stories Become Cinema."
+          width={1024}
+          height={576}
+          preload
+          unoptimized
+          className="block h-auto w-full"
+        />
       </div>
 
       {/* Explore Our Movies CTA */}
