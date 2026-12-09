@@ -6,7 +6,7 @@ export function AboutSection() {
     <section
       id="about"
       aria-labelledby="about-heading"
-      className="relative bg-[#080808] pt-10 pb-20 sm:py-32 lg:py-40"
+      className="relative bg-[#080808] pt-6 pb-20 sm:py-32 lg:py-40"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-12">
         <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-16">
