@@ -22,15 +22,15 @@ export function HeroSection() {
         {/* Mobile edge dissolves so the framed soundstage melts seamlessly into #080808 */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#080808] via-transparent to-[#080808] md:hidden"
+          className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#080808] to-transparent md:hidden"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#080808] via-[#080808]/40 to-transparent md:hidden"
+          className="absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-[#080808] via-[#080808]/55 to-transparent md:hidden"
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#080808]/65 via-transparent to-[#080808]/65 md:hidden"
+          className="absolute inset-0 bg-gradient-to-r from-[#080808]/55 via-transparent to-[#080808]/55 md:hidden"
         />
       </div>
 
